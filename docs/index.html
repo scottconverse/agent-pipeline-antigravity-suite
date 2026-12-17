@@ -142,8 +142,8 @@
             <div class="panel-graphic">
               <div class="feature-card glass">
                 <div class="feature-card-icon"><i class="fa-solid fa-shield-heart text-gradient"></i></div>
-                <h4>Zero Context Loss</h4>
-                <p>LLM context compactions wipe out short-term variables. Our hook engine writes state cache to disk and restores it dynamically upon session reload, allowing workflows to run indefinitely without forgetting goals.</p>
+                <h4>Compaction-Resistant Memory</h4>
+                <p>LLM context compactions wipe out short-term variables. Our hook engine writes state cache to disk and restores it on session reload, so run state and goals can survive a compaction event.</p>
               </div>
               <div class="feature-card glass">
                 <div class="feature-card-icon"><i class="fa-solid fa-lock text-gradient"></i></div>
@@ -178,7 +178,7 @@
                 <li>
                   <span class="check-icon"><i class="fa-solid fa-circle-check"></i></span>
                   <div>
-                    <strong>Evidence-Based Validation:</strong> Every defect requires precise citations (files, line ranges, outputs) ensuring zero hallucinations.
+                    <strong>Evidence-Based Validation:</strong> Every defect requires precise citations (files, line ranges, outputs), so findings stay grounded in cited evidence.
                   </div>
                 </li>
                 <li>
@@ -333,7 +333,7 @@
             <div class="step-badge">1</div>
             <div>
               <h4>Clone the Monorepo</h4>
-              <p>Download the latest release and plugin directory structure.</p>
+              <p>Clone or download this repository and review the plugin directory structure.</p>
             </div>
           </div>
 
