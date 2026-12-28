@@ -1,6 +1,6 @@
 # Antigravity Agent Pipeline Suite
 
-A premium suite of native plugins for the **Antigravity** agent, bringing bulletproof multi-stage orchestration, human-in-the-loop validation, memory persistence, and deep automated auditing to your software development workflows.
+This preview suite adds multi-stage pipeline and audit plugins to the Antigravity agent for software developers. [A Fork Commons project](https://forkcommons.org/workshop.html#current-tools).
 
 ### 🔗 Quick Links
 * **[Live Landing Page](https://scottconverse.github.io/agent-pipeline-antigravity-suite/)**
